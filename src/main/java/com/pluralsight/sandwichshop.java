@@ -17,7 +17,7 @@ public class sandwichshop {
         Scanner keyboard = new Scanner(System.in);
         double regular = 5.45;
         double large = 8.95;
-        double grandtotal = 0;
+        double grandTotal = 0;
 
 
         System.out.print("Please enter the size of the sandwich (1 for regular and 2 for large):");
@@ -25,6 +25,28 @@ public class sandwichshop {
 
         System.out.print("Enter your age for discount: ");
         int age = keyboard.nextInt();
+        if (size==1) {
+            grandTotal = regular;
+        } else if (size==2) {
+            grandTotal = large;
+        } else {
+            System.out.println("Wrong option please restart");
+        }
+
+        if (age <= 17) {
+            grandTotal*=0.9;
+        } else if (age >= 65) {
+            grandTotal *= 0.8;
+        }
+        System.out.println("Your order total is: $" + grandTotal);
+
+
+
+
+        }
+
+
+        }
 
 
 
